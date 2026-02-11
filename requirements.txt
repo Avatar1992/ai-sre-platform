@@ -1,0 +1,8 @@
+langchain
+langchain-ollama
+langgraph
+pydantic
+rich
+typer
+streamlit
+sqlite-utils
